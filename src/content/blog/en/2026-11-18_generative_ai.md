@@ -35,6 +35,8 @@ They are 3 big topics that are the usual issues with this technology. I think it
 
 - **Hardware cost:** I'm scared of the day I'll have to change my RAM or GPU. Even if I'll probably be able to afford it because of my job, it's going to be very expensive for something probably worse than what I have right now
 - **Forcing genai everywhere:** Just, give people the choice. If your technology is so great, it'll grow (spoiler: it won't).
+- **Slop is drowning genuine content on the internet**, it's getting hard to find some quality stuff
+- **GenAI bots are spamming my, and everyone's servers, and open-source repositories**
 
 ## My own experimentations
 

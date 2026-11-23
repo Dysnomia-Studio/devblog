@@ -36,6 +36,8 @@ Ce sont les trois grands thèmes qui constituent les problèmes habituels liés 
 
 - **Coût du matériel :** Je redoute le jour où je devrai changer ma RAM ou mon GPU. Même si je pourrai probablement me le permettre financièrement grâce à mon travail, ça va me coûter très cher pour un équipement qui sera sans doute moins bien que celui que j'ai actuellement
 - **Le forcing sur l'IA partout :** Laissez simplement le choix aux gens. Si votre technologie est si géniale, elle s'imposera d'elle-même (spoiler : ça ne sera pas le cas).
+- **Le contenu de mauvaise qualité noie le contenu authentique sur Internet**, il devient de plus en plus difficile de trouver du contenu de qualité
+- **Les bots GenAI inondent de spam mes serveurs, ceux de tout le monde, ainsi que les dépôts open source**
 
 ## Mes propres expérimentations
 
