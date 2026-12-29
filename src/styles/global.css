@@ -98,7 +98,12 @@ input {
 	font-size: 16px;
 }
 table {
+	border-spacing: 0;
 	width: 100%;
+}
+table th, table td {
+	border: 1px solid #dddddd;
+	padding: 0.2rem;
 }
 img {
 	max-width: 100%;
